@@ -44,6 +44,16 @@ keywords = {
         'at': ["alle"],  
         'weekdays': ["lunedi", "martedi", "mercoledi", "giovedi", "venerdi", "sabato", "domenica"],# TODO: "ì" (like venerdì) clashes with top level keywords
     },
+    'rm': {
+        'now': ['ussa', 'immediat'],
+        'noon': ['mezdi'],
+        'midnight': ['mesanotg'],
+        'today': ['oz'],
+        'tomorrow': ['damaun'],
+        'at': ['il'],
+        'days': [r'en (\d+) dis'],
+        'weekdays': [ 'glindesdi', 'mardi', 'mesemna', 'gievgia', 'venderdi', 'sonda', 'dumengia' ],
+    },
 }
 
 
@@ -82,6 +92,8 @@ def _process_tokens(tokens, sloppy_validation=False):
                'departure': 'départ', 'arrival': 'arrivée'},
         'it': {'from': 'da', 'to': 'a', 'via': 'via',
                'departure': 'partenza', 'arrival': 'arrivo'},
+        'rm': { 'from': 'da', 'to': 'a', 'via': 'via',
+               'departure': 'partenza', 'arrival': 'arrivada'},
     }
 
     # Detect language

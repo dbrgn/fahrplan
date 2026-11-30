@@ -42,6 +42,7 @@ def main():
                 + ' de -- von, nach, via, ab, an\n'
                 + ' fr -- de, à, via, départ, arrivée\n'
                 + ' it -- da, a, via, partenza, arrivo\n'
+                + ' rm -- da, a, via, partenza, arrivada\n'
                 + '\n'
                 + ' You can also use natural time and date specifications in your language, like:\n'
                 + ' - "now", "immediately", "at noon", "at midnight",\n'
